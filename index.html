@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parcial 1.0 Programacion web </title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="Css/style.css">
 </head>
 <body>
     <header>
@@ -13,7 +14,7 @@
             <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#">Noticias</a>
+                  <a class="nav-link" aria-current="page" href="#">Noticias</a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" href="Admin.html">Admin</a>
@@ -25,7 +26,7 @@
                   <a class="nav-link" href="About.html">About</a>
                 </li>
               </ul>
-              <form class="d-flex" role="search">
+              <form class="form__button" role="search">
                 <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
                 <button class="btn btn-outline-success" type="submit">Search</button>
               </form>
@@ -33,5 +34,95 @@
           </div>
         </nav>
     </header>
+    <main>
+        <section class="noticias">
+            <div class="container card__container">
+
+            </div>
+            <div class="container noticias">
+                <h1>Otras Paginas de noticias</h1>
+                    <div class="nacionales">
+                        <div class="card">
+                            <h2 class="card__title">Noticia</h2>
+                            <h3 class="card__subtitle"> Descripcion</h3>
+                            <p class="card__description">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum necessitatibus odio ipsa reiciendis dolor qui possimus sed quidem vitae nesciunt magnam, velit fugiat quos pariatur repellendus repudiandae omnis nemo iure.
+                            </p>
+                            <img src="Imagenes/Gokuuuu.jpg" alt="image" class="image__card">
+                            <button class="button button__card">Comprar</button>
+                        </div>
+                        <div class="card">
+                            <h2 class="card__title">Noticia</h2>
+                            <h3 class="card__subtitle"> Descripcion</h3>
+                            <p class="card__description">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum necessitatibus odio ipsa reiciendis dolor qui possimus sed quidem vitae nesciunt magnam, velit fugiat quos pariatur repellendus repudiandae omnis nemo iure.
+                            </p>
+                            <img src="Imagenes/GokuFaseIncompleto.avif" alt="image" class="image__card">
+                            <button class="button button__card">Comprar</button>
+                        </div>
+                        <div class="card">
+                            <h2 class="card__title">Noticia</h2>
+                            <h3 class="card__subtitle"> Descripcion</h3>
+                            <p class="card__description">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum necessitatibus odio ipsa reiciendis dolor qui possimus sed quidem vitae nesciunt magnam, velit fugiat quos pariatur repellendus repudiandae omnis nemo iure.
+                            </p>
+                            <img src="Imagenes/Goku5K.jpg" alt="image" class="image__card">
+                            <button class="button button__card">Comprar</button>
+                        </div>
+                    </div>
+                    <div class="internacionales">
+                        <h1 class="title__noticias">Otras paginas de noticias</h1>
+                        <div class="internacionales__content">
+                            <!-- HTML -->
+                            <fieldset class="news-box" aria-labelledby="news-title">
+                              <legend id="news-title" class="sr-only">Noticias por región</legend>
+                            
+                              <div class="news-grid">
+                                <div class="col">
+                                  <h3 class="col-title">NACIONALES</h3>
+                                
+                                  <details>
+                                    <summary>Bogotá</summary>
+                                    <ul>
+                                      <li>El Tiempo</li>
+                                      <li class="muted">El Espectador</li>
+                                    </ul>
+                                  </details>
+                              
+                                  <details>
+                                    <summary>Neiva</summary>
+                                    <ul>
+                                      <li>La Nación</li>
+                                      <li>El Diario del Huila</li>
+                                    </ul>
+                                  </details>
+                                </div>
+                            
+                                <div class="col">
+                                  <h3 class="col-title">INTERNACIONALES</h3>
+                                
+                                  <details>
+                                    <summary>EE.UU</summary>
+                                    <ul>
+                                      <li class="muted">The New York Times</li>
+                                      <li>Los Angeles Times</li>
+                                    </ul>
+                                  </details>
+                              
+                                  <details>
+                                    <summary>Argentina</summary>
+                                    <ul>
+                                      <li>La Nación</li>
+                                      <li>El Clarín</li>
+                                    </ul>
+                                  </details>
+                                </div>
+                              </div>
+                            </fieldset>
+                        </div>
+                    </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
